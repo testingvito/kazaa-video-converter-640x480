@@ -1,0 +1,26 @@
+# FFmpeg binaries are intentionally not distributed with the project.
+/core/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+.env/
+
+# Generated video files
+*.mp4
+*.mpg
+
+# Temporary and operating-system files
+*.tmp
+*.temp
+*.swp
+*.swo
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
