@@ -1,5 +1,8 @@
 # FFmpeg binaries are intentionally not distributed with the project.
 /core/
+dist/
+build/
+*.spec
 
 # Python
 __pycache__/
